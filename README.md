@@ -1,6 +1,8 @@
 # MemeInterpret: Towards an All-in-one Dataset for Meme Understanding
 
-Data and code accompanying the paper "MemeInterpret: Towards an All-in-one Dataset for Meme Understanding" (to appear at EMNLP Findings 2025)
+Data and code accompanying the paper **“MemeInterpret: Towards an All-in-One Dataset for Meme Understanding”** (*EMNLP Findings 2025*)
+
+Paper: https://aclanthology.org/2025.findings-emnlp.871/
 
 ## Data
 
@@ -28,4 +30,15 @@ To be updated
 
 ## Cite
 
-To be updated with EMNLP Findings 2025 citation.
+```bibtex
+@inproceedings{park-etal-2025-memeinterpret,
+  title = "{M}eme{I}nterpret: Towards an All-in-One Dataset for Meme Understanding",
+  author = "Park, Jeongsik and Nguyen, Khoi P. N. and Park, Jihyung and Kim, Minseok and Lee, Jaeheon and Choi, Jae Won and Ganta, Kalyani and Kasu, Phalgun Ashrit and Sarakinti, Rohan and Vipperla, Sanjana and Sathanapalli, Sai and Vaghani, Nishan and Ng, Vincent",
+  booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  pages = "16073--16087",
+  year = "2025",
+  address = "Suzhou, China",
+  publisher = "Association for Computational Linguistics",
+  doi = "10.18653/v1/2025.findings-emnlp.871"
+}
+```
