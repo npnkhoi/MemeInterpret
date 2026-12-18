@@ -5,7 +5,24 @@
 [![DOI](https://img.shields.io/badge/DOI-10.18653%2Fv1%2F2025.findings--emnlp.871-orange)](https://doi.org/10.18653/v1/2025.findings-emnlp.871)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 
-Official data and code repository for the paper:
+**MemeInterpret** lets researchers evaluate whether a vision-language model can describe a meme literally, identify relevant background knowledge and explain its implied meaning. The release contains 6,810 examples aligned with Facebook Hateful Memes.
+
+[Train](data/memeinterpret/train_data.json) · [Dev](data/memeinterpret/dev_data.json) · [Test](data/memeinterpret/test_data.json) · [Schema](#schema) · [Google Scholar](https://scholar.google.com/scholar?q=%22MemeInterpret%3A+Towards+an+All-in-One+Dataset+for+Meme+Understanding%22)
+
+## Choosing an evaluation target
+
+| Research question | Reference field |
+| --- | --- |
+| What does the image show? | `image_caption` |
+| What do the image and text literally say together? | `surface_message` |
+| What context helps explain the meme? | `background_knowledge_list` |
+| What does the meme imply? | `meme_caption_list` |
+
+For an end-to-end captioning evaluation, provide the image and overlaid text and hold out the reference captions. To study knowledge use, repeat the evaluation with annotated background knowledge and report the two conditions separately.
+
+For reader-perceived communicative intent on SemEval memes, see [MemeIntent](https://github.com/lucasjeongsikpark/MemeIntent).
+
+## Paper
 
 > **MemeInterpret: Towards an All-in-One Dataset for Meme Understanding**
 > Jeongsik Park, Khoi P. N. Nguyen, Jihyung Park, Minseok Kim, Jaeheon Lee, Jae Won Choi, Kalyani Ganta, Phalgun Ashrit Kasu, Rohan Sarakinti, Sanjana Vipperla, Sai Sathanapalli, Nishan Vaghani, Vincent Ng.
@@ -189,4 +206,4 @@ MemeInterpret is built on top of the [Facebook Hateful Memes Challenge](https://
 
 ## 🔎 Keywords
 
-_meme understanding · meme captioning · hateful memes · multimodal NLP · vision-language models · VLM · LLaVA · computational meme understanding (CMU) · hate-speech explanation · multimodal dataset · EMNLP 2025_
+_meme understanding · knowledge-intensive multimodal reasoning · implicit meaning · meme captioning · hateful memes · multimodal NLP · vision-language models · VLM · LLaVA · computational meme understanding (CMU) · hate-speech explanation · multimodal dataset · EMNLP 2025_
